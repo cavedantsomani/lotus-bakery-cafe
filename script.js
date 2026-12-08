@@ -31,7 +31,7 @@ const PRODUCTS = [
   { name: "Butter Croissant", cat: "pastries", price: 80, unit: "/ pc", emo: "🥐", tag: "Flaky", eggless: false,
     desc: "Golden, buttery, flaky layers — baked fresh every morning.", img: IMG("photo-1555507036-ab1f4038808a"), featured: true },
   { name: "Chocolate Donut", cat: "pastries", price: 60, unit: "/ pc", emo: "🍩", tag: "Kids' choice", eggless: false,
-    desc: "Soft ring donut dipped in chocolate glaze with sprinkles.", img: IMG("photo-1551024601-bec78aea704b") },
+    desc: "Soft ring donut dipped in chocolate glaze with sprinkles.", img: IMG("photo-1551024601-bec78aea704b"), featured: true },
 
   { name: "Milk Bread", cat: "breads", price: 45, unit: "/ loaf", emo: "🍞", tag: "Daily fresh", eggless: true,
     desc: "Soft, fluffy sandwich loaf for your perfect breakfast.", img: IMG("photo-1509440159596-0249088772ff") },
@@ -59,7 +59,7 @@ const PRODUCTS = [
   { name: "Cold Coffee", cat: "beverages", price: 120, unit: "/ glass", emo: "🧋", tag: "Chill vibes", eggless: true,
     desc: "Thick, creamy and frothy — Beawar's favourite summer cooler.", img: IMG("photo-1461023058943-07fcbe16d735"), featured: true },
   { name: "Cappuccino", cat: "beverages", price: 110, unit: "/ cup", emo: "☕", tag: "Freshly brewed", eggless: true,
-    desc: "Bold espresso topped with velvety milk foam and a little art.", img: IMG("photo-1495474472287-4d71bcdd2085") },
+    desc: "Bold espresso topped with velvety milk foam and a little art.", img: IMG("photo-1495474472287-4d71bcdd2085"), featured: true },
   { name: "Masala Chai", cat: "beverages", price: 40, unit: "/ cup", emo: "🫖", tag: "Desi love", eggless: true,
     desc: "Kadak chai brewed with ginger, elaichi and lots of pyaar.", img: IMG("photo-1571934811356-5cc061b6821f") },
   { name: "Oreo Shake", cat: "beverages", price: 140, unit: "/ glass", emo: "🥤", tag: "Indulgent", eggless: true,
